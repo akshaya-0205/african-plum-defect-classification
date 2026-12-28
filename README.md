@@ -64,6 +64,9 @@ Because the dataset is imbalanced—with far more `unaffected` plums than minori
 
 <img src="African%20plum%20classification/Result/efficientnet_confusion_matrix.png" alt="EfficientNet-B2 Confusion Matrix" width="600" />
 
+**Correct Predictions (Sample Outputs):**
+
+<img src="African%20plum%20classification/Result/correct_predictions.png" alt="Correct Predictions" width="100%" />
 
 **Grad-CAM Error Analysis (Misclassifications):**
 
@@ -90,9 +93,12 @@ Trained `.pth` checkpoint files are excluded from this repository to keep it lig
 African plum classification/
 ├── Notebook/
 │   └── fork-of-african-plum-sort (2).ipynb
-├── Result/
-│   ├── efficientnetb2.png
-│   ├── efficientnet_confusion_matrix.png
-│   ├── grad cam for misclassification.png
-│   └── testset_confusion_matrix.png
-└── README.md
+└── Result/
+    ├── classification_report.txt
+    ├── correct_prediction.png
+    ├── efficientnetb2.png
+    ├── efficientnet_confusion_matrix.png
+    ├── grad cam for misclassification.png
+    └── testset_confusion_matrix.png
+README.md
+
