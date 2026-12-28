@@ -15,16 +15,19 @@ Because the dataset is imbalanced—with far more `unaffected` plums than minori
 ### Visualizations
 
 **Training Curves (EfficientNet-B2, 12 Epochs):**
-![Training Curves](African%20plum%20classification/Result/efficientnetb2.png)
 
-**Confusion Matrix — EfficientNet-B0 (Test Set, 71.05%):**
-![Test Set Confusion Matrix](African%20plum%20classification/Result/testset_confusion_matrix.png)
+<img src="African%20plum%20classification/Result/efficientnetb2.png" alt="Training Curves" width="100%" />
 
-**Confusion Matrix — EfficientNet-B2 (72.23%):**
-![EfficientNet-B2 Confusion Matrix](African%20plum%20classification/Result/efficientnet_confusion_matrix.png)
+**Confusion Matrices — EfficientNet-B0 vs. EfficientNet-B2:**
+
+| EfficientNet-B0 (Test Set, 71.05%) | EfficientNet-B2 (72.23%) |
+| :---: | :---: |
+| <img src="African%20plum%20classification/Result/testset_confusion_matrix.png" alt="EfficientNet-B0 Confusion Matrix" width="100%" /> | <img src="African%20plum%20classification/Result/efficientnet_confusion_matrix.png" alt="EfficientNet-B2 Confusion Matrix" width="100%" /> |
 
 **Grad-CAM Error Analysis (Misclassifications):**
-![Grad-CAM Misclassifications](African%20plum%20classification/Result/grad%20cam%20for%20misclassification.png)
+
+<img src="African%20plum%20classification/Result/grad%20cam%20for%20misclassification.png" alt="Grad-CAM Misclassifications" width="100%" />
+
 
 ## Key Findings
 * **Consistent performers:** `unaffected`, `rotten`, and `unripe` reliably reached ~0.80 F1-scores across runs.
