@@ -37,6 +37,15 @@ Because the dataset is imbalanced—with far more `unaffected` plums than minori
 * **Primary challenge:** `bruised` remains the hardest class to distinguish from `unaffected` and `spotted` due to subtle surface discoloration.
 * **Split comparison:** Moving from 70/15/15 to 80/10/10 increased training volume and raised `cracked` recall to **75.00%**, but overall accuracy remained nearly flat (**72.06%** vs. **72.23%**) while shrinking the test set to 451 images. With only 16 `cracked` test samples in the 10% split, the 70/15/15 EfficientNet-B2 model is retained as the primary benchmark for statistical reliability.
 
+## Model Weights & Reproducibility
+
+Trained `.pth` checkpoint files are excluded from this repository to keep it lightweight. To reproduce the final **EfficientNet-B2 (70/15/15 split, 72.23% accuracy)** model:
+
+1. Download the **African Plums Dataset** from Kaggle (`Arnaud Fadja`, 4,507 images across 6 classes) and attach it to a Kaggle notebook with a **Tesla T4 GPU** accelerator enabled.
+2. Open and run the notebook inside `African plum classification/` from top to bottom.
+3. The script uses a fixed random seed (`SEED=42`) for the stratified 70% Train / 15% Val / 15% Test split and saves the best checkpoint based on Validation Macro F1.
+
+
 ## Repository Structure
 
 ```text
