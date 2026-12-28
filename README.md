@@ -18,11 +18,14 @@ Because the dataset is imbalanced—with far more `unaffected` plums than minori
 
 <img src="African%20plum%20classification/Result/efficientnetb2.png" alt="Training Curves" width="100%" />
 
-**Confusion Matrices — EfficientNet-B0 vs. EfficientNet-B2:**
+**Confusion Matrix — EfficientNet-B0 (Test Set, 71.05%):**
 
-| EfficientNet-B0 (Test Set, 71.05%) | EfficientNet-B2 (72.23%) |
-| :---: | :---: |
-| <img src="African%20plum%20classification/Result/testset_confusion_matrix.png" alt="EfficientNet-B0 Confusion Matrix" height="380" /> | <img src="African%20plum%20classification/Result/efficientnet_confusion_matrix.png" alt="EfficientNet-B2 Confusion Matrix" height="380" /> |
+<img src="African%20plum%20classification/Result/testset_confusion_matrix.png" alt="EfficientNet-B0 Confusion Matrix" width="600" />
+
+**Confusion Matrix — EfficientNet-B2 (72.23%):**
+
+<img src="African%20plum%20classification/Result/efficientnet_confusion_matrix.png" alt="EfficientNet-B2 Confusion Matrix" width="600" />
+
 
 **Grad-CAM Error Analysis (Misclassifications):**
 
