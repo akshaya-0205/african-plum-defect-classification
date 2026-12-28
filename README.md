@@ -19,6 +19,7 @@ pip install torch torchvision scikit-learn matplotlib seaborn pillow opencv-pyth
 
 The notebook expects the African Plums Dataset (4,507 RGB images across 6 class folders):
 
+```text
 african_plums/
 ├── bruised/       (319 images)
 ├── cracked/       (162 images)
@@ -26,6 +27,7 @@ african_plums/
 ├── spotted/       (759 images)
 ├── unaffected/    (1,721 images)
 └── unripe/        (826 images)
+```
 
 ## How to Train & Evaluate
 
