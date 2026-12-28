@@ -2,6 +2,42 @@
 
 A deep learning computer vision project classifying **4,507 African plum images** across 6 quality and defect categories: `bruised`, `cracked`, `rotten`, `spotted`, `unaffected`, and `unripe`.
 
+## Setup & Usage
+
+### Environment Requirements
+* **Platform:** Kaggle Notebooks (or local machine with CUDA-enabled GPU)
+* **Hardware:** Tesla T4 GPU (16 GB VRAM recommended; CPU works for single-image inference)
+* **Python:** 3.10+
+
+## Package Installation
+
+If running outside Kaggle (which pre-installs most of these), install the dependencies with:
+
+pip install torch torchvision scikit-learn matplotlib seaborn pillow opencv-python
+
+## Dataset Structure Assumed
+
+The notebook expects the African Plums Dataset (4,507 RGB images across 6 class folders):
+
+african_plums/
+├── bruised/       (319 images)
+├── cracked/       (162 images)
+├── rotten/        (720 images)
+├── spotted/       (759 images)
+├── unaffected/    (1,721 images)
+└── unripe/        (826 images)
+
+## How to Train & Evaluate
+
+Attach the African Plums Dataset to the Kaggle notebook (or update the dataset root path variable at the top of the notebook).
+Run all cells sequentially (Run All).
+Training: Automatically creates a stratified 70% Train (3,154) / 15% Val (676) / 15% Test (677) split (SEED=42), applies domain-safe augmentations and square-root class weights, and trains EfficientNet-B2 at 300×300 for 12 epochs, saving the best checkpoint based on Validation Macro F1.
+Evaluation: Loads the best checkpoint and evaluates on the held-out test set to generate the classification report, confusion matrix, and Grad-CAM visualizations.
+
+## How to Run Inference
+
+Run the final inference/benchmark cell in the notebook on a single RGB image (or test loader) to output the predicted defect class, confidence score, and inference latency (~12.17 ms/image on Tesla T4).
+
 ## Approach & Experimental Results
 
 Because the dataset is imbalanced—with far more `unaffected` plums than minority defect classes like `cracked` and `bruised`—I ran a series of controlled experiments on Kaggle (Tesla T4 GPU) to compare architectures and data splits:
