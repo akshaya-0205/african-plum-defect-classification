@@ -42,7 +42,7 @@ Run the final inference/benchmark cell in the notebook on a single RGB image (or
 
 ## Approach & Experimental Results
 
-Because the dataset is imbalanced—with far more `unaffected` plums than minority defect classes like `cracked` and `bruised`—I ran a series of controlled experiments on Kaggle (Tesla T4 GPU) to compare architectures and data splits:
+Because the dataset is imbalanced, with far more `unaffected` plums than minority defect classes like `cracked` and `bruised`, I ran a series of controlled experiments on Kaggle (Tesla T4 GPU) to compare architectures and data splits:
 
 | Model | Data Split | Epochs | Test Accuracy | Notes |
 | :--- | :---: | :---: | :---: | :--- |
