@@ -15,16 +15,16 @@ Because the dataset is imbalanced—with far more `unaffected` plums than minori
 ### Visualizations
 
 **Training Curves (EfficientNet-B2, 12 Epochs):**
-![Training Curves](African%20plum%20classificationResult/efficientnetb2.png)
+![Training Curves](African%20plum%20classification/Result/efficientnetb2.png)
 
 **Confusion Matrix — EfficientNet-B0 (Test Set, 71.05%):**
-![Test Set Confusion Matrix](African%20plum%20classificationResult/testset_confusion_matrix.png)
+![Test Set Confusion Matrix](African%20plum%20classification/Result/testset_confusion_matrix.png)
 
 **Confusion Matrix — EfficientNet-B2 (72.23%):**
-![EfficientNet-B2 Confusion Matrix](African%20plum%20classificationResult/efficientnet_confusion_matrix.png)
+![EfficientNet-B2 Confusion Matrix](African%20plum%20classification/Result/efficientnet_confusion_matrix.png)
 
 **Grad-CAM Error Analysis (Misclassifications):**
-![Grad-CAM Misclassifications](African%20plum%20classificationResult/grad%20cam%20for%20misclassification.png)
+![Grad-CAM Misclassifications](African%20plum%20classification/Result/grad%20cam%20for%20misclassification.png)
 
 ## Key Findings
 * **Consistent performers:** `unaffected`, `rotten`, and `unripe` reliably reached ~0.80 F1-scores across runs.
